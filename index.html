@@ -1,0 +1,1295 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>English-Chinese Speaking Starter 双语口语小书</title>
+    <link href="https://fonts.googleapis.com/css2?family=Sorts+Mill+Goudy:ital@0;1&family=Oranienbaum&family=Quattrocento+Sans:ital,wght@0,400;0,700;1,400&family=Noto+Serif+SC:wght@400;700&family=Noto+Sans+SC:wght@400;700&display=swap" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Quattrocento Sans', 'Noto Sans SC', sans-serif;
+            background-color: #FDFBF6;
+            color: #4A4540;
+            line-height: 1.6;
+        }
+
+        .page {
+            min-height: 100vh;
+            padding: 40px;
+            display: flex;
+            flex-direction: column;
+            position: relative;
+            page-break-after: always;
+        }
+
+        /* Cover Page */
+        .cover-page {
+            background: linear-gradient(135deg, #B57D61 0%, #D8A05F 100%);
+            color: #FDFBF6;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+        }
+
+        .cover-page img {
+            width: 100%;
+            max-width: 500px;
+            height: 300px;
+            object-fit: cover;
+            border-radius: 12px;
+            margin-bottom: 30px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+        }
+
+        .cover-page h1 {
+            font-family: 'Sorts Mill Goudy', 'Noto Serif SC', serif;
+            font-size: 3.5rem;
+            margin-bottom: 15px;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.2);
+        }
+
+        .cover-page .subtitle {
+            font-size: 1.8rem;
+            margin-bottom: 25px;
+            opacity: 0.95;
+        }
+
+        .cover-page .description {
+            font-size: 1.2rem;
+            opacity: 0.85;
+            max-width: 600px;
+        }
+
+        /* Content Pages */
+        .content-page {
+            padding: 50px 60px;
+        }
+
+        .page-number {
+            position: absolute;
+            bottom: 30px;
+            right: 40px;
+            font-size: 0.9rem;
+            color: #A3A99B;
+        }
+
+        h2 {
+            font-family: 'Sorts Mill Goudy', 'Noto Serif SC', serif;
+            font-size: 2.5rem;
+            color: #B57D61;
+            margin-bottom: 25px;
+            border-bottom: 3px solid #D8A05F;
+            padding-bottom: 15px;
+        }
+
+        h3 {
+            font-family: 'Oranienbaum', 'Noto Serif SC', serif;
+            font-size: 1.8rem;
+            color: #D8A05F;
+            margin: 25px 0 15px 0;
+        }
+
+        .bilingual-text {
+            margin-bottom: 20px;
+        }
+
+        .english {
+            font-size: 1.1rem;
+            color: #4A4540;
+            margin-bottom: 8px;
+        }
+
+        .chinese {
+            font-size: 1rem;
+            color: #A3A99B;
+            font-style: italic;
+        }
+
+        .highlight-box {
+            background: rgba(181, 125, 97, 0.1);
+            border-left: 4px solid #B57D61;
+            padding: 20px 25px;
+            margin: 25px 0;
+            border-radius: 0 8px 8px 0;
+        }
+
+        .tip-box {
+            background: rgba(216, 160, 95, 0.1);
+            border-left: 4px solid #D8A05F;
+            padding: 15px 20px;
+            margin: 20px 0;
+            border-radius: 0 8px 8px 0;
+        }
+
+        .tip-box strong {
+            color: #D8A05F;
+        }
+
+        .method-card {
+            background: white;
+            border-radius: 12px;
+            padding: 25px;
+            margin: 20px 0;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.08);
+            border-top: 4px solid #B57D61;
+        }
+
+        .method-steps {
+            counter-reset: step-counter;
+        .method-steps {
+            counter-reset: step-counter;
+            list-style: none; /* Added this line to hide default numbers */
+        }            list-style: none;
+        }
+
+        .method-steps li {
+            counter-increment: step-counter;
+            margin-bottom: 15px;
+            padding-left: 40px;
+            position: relative;
+        }
+
+        .method-steps li::before {
+            content: counter(step-counter);
+            position: absolute;
+            left: 0;
+            top: 0;
+            background: #B57D61;
+            color: white;
+            width: 28px;
+            height: 28px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: bold;
+            font-size: 0.9rem;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 25px 0;
+            background: white;
+            border-radius: 8px;
+            overflow: hidden;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.08);
+        }
+
+        th {
+            background: #B57D61;
+            color: white;
+            padding: 15px;
+            text-align: left;
+            font-weight: 600;
+        }
+
+        td {
+            padding: 12px 15px;
+            border-bottom: 1px solid #eee;
+        }
+
+        tr:nth-child(even) {
+            background: rgba(181, 125, 97, 0.05);
+        }
+
+        .example-box {
+            background: rgba(163, 169, 155, 0.1);
+            padding: 20px;
+            border-radius: 8px;
+            margin: 20px 0;
+            border-left: 4px solid #A3A99B;
+        }
+
+        .pronunciation {
+            color: #A3A99B;
+            font-style: italic;
+        }
+
+        .page-image {
+            width: 100%;
+            max-height: 300px;
+            object-fit: cover;
+            border-radius: 12px;
+            margin: 25px 0;
+            box-shadow: 0 6px 20px rgba(0,0,0,0.1);
+        }
+
+        .two-column {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 30px;
+            margin: 25px 0;
+        }
+
+        .phrase-item {
+            background: white;
+            padding: 15px 20px;
+            border-radius: 8px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.06);
+            border-left: 3px solid #D8A05F;
+        }
+
+        .phrase-english {
+            font-weight: 600;
+            color: #4A4540;
+            margin-bottom: 5px;
+        }
+
+        .phrase-chinese {
+            color: #A3A99B;
+            font-size: 0.95rem;
+        }
+
+        .calendar-grid {
+            display: grid;
+            grid-template-columns: repeat(7, 1fr);
+            gap: 10px;
+            margin: 20px 0;
+        }
+
+        .calendar-day {
+            background: white;
+            padding: 15px 8px;
+            border-radius: 8px;
+            text-align: center;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.06);
+            border-top: 3px solid #B57D61;
+        }
+
+        .calendar-day .day-number {
+            font-weight: bold;
+            color: #B57D61;
+            font-size: 1.1rem;
+        }
+
+        .calendar-day .task {
+            font-size: 0.75rem;
+            color: #4A4540;
+            margin-top: 5px;
+        }
+
+        .checklist {
+            list-style: none;
+        }
+
+        .checklist li {
+            padding: 15px 0;
+            border-bottom: 1px solid #eee;
+            position: relative;
+            padding-left: 40px;
+        }
+
+        .checklist li::before {
+            content: "☐";
+            position: absolute;
+            left: 0;
+            color: #D8A05F;
+            font-size: 1.5rem;
+        }
+
+        .rhyme-box {
+            background: linear-gradient(135deg, rgba(216, 160, 95, 0.1) 0%, rgba(181, 125, 97, 0.1) 100%);
+            padding: 25px;
+            border-radius: 12px;
+            margin: 20px 0;
+            text-align: center;
+            border: 2px dashed #D8A05F;
+        }
+
+        .rhyme-box p {
+            font-size: 1.1rem;
+            line-height: 1.8;
+            color: #4A4540;
+        }
+
+        /* Final Page */
+        .final-page {
+            background: linear-gradient(135deg, #D8A05F 0%, #B57D61 100%);
+            color: #FDFBF6;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+        }
+
+        .final-page img {
+            width: 100%;
+            max-width: 500px;
+            height: 300px;
+            object-fit: cover;
+            border-radius: 12px;
+            margin-bottom: 40px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+        }
+
+        .final-page h2 {
+            font-family: 'Sorts Mill Goudy', 'Noto Serif SC', serif;
+            font-size: 3rem;
+            color: #FDFBF6;
+            border: none;
+            margin-bottom: 20px;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.2);
+        }
+
+        .final-page .chinese-final {
+            font-size: 1.8rem;
+            margin-bottom: 30px;
+            opacity: 0.95;
+        }
+
+        .final-page .call-to-action {
+            font-size: 1.3rem;
+            opacity: 0.85;
+            max-width: 600px;
+        }
+
+        .formula {
+            background: #4A4540;
+            color: #FDFBF6;
+            padding: 15px 25px;
+            border-radius: 8px;
+            font-family: 'Oranienbaum', serif;
+            font-size: 1.2rem;
+            margin: 20px 0;
+            display: inline-block;
+        }
+
+        @media (max-width: 768px) {
+            .page {
+                padding: 20px;
+            }
+            
+            .content-page {
+                padding: 30px 25px;
+            }
+            
+            h2 {
+                font-size: 2rem;
+            }
+            
+            .two-column {
+                grid-template-columns: 1fr;
+            }
+            
+            .cover-page h1 {
+                font-size: 2.5rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Page 1: Cover -->
+    <div class="page cover-page">
+        <img src="cover_image.png" alt="Cover">
+        <h1>English-Chinese Speaking Starter</h1>
+        <p class="subtitle">双语口语小书</p>
+        <p class="description">15个方法·纯口语·零压力<br>15 Methods, Pure Speaking, Zero Pressure</p>
+        <div style="margin-top: 40px; font-size: 1rem; opacity: 0.7;">
+            专为中文母语者设计 | For Chinese Speakers
+        </div>
+    </div>
+
+    <!-- Page 2: Why Speak English -->
+    <div class="page content-page">
+        <h2>Why 说英语? 为什么学英语?</h2>
+        <img class="page-image" src="motivation_image.png" alt="Motivation">
+        
+        <div class="bilingual-text">
+            <p class="english">"Because I want to watch Harry Potter in English without waiting for subtitles!"</p>
+            <p class="chinese">"因为我想看懂《哈利·波特》原声,不用等字幕!"</p>
+        </div>
+
+        <div class="bilingual-text">
+            <p class="english">"Because my boss suddenly says 'Let's have a quick call', and I don't want to just answer OK."</p>
+            <p class="chinese">"因为老板突然说'Let\'s have a quick call',我不想只回答 OK。"</p>
+        </div>
+
+        <div class="bilingual-text">
+            <p class="english">"Because the world is huge, and beyond Chinese, there are 1.5 billion more voices to connect with."</p>
+            <p class="chinese">"因为世界很大,中文之外,还有15亿个声音可以交流。"</p>
+        </div>
+
+        <div class="highlight-box">
+            <p class="english"><strong>Here's the truth:</strong> You don't need 100 reasons. Just one is enough. Maybe it's to travel confidently, to understand your favorite songs, to get a better job, or simply to prove to yourself that you can. Whatever your reason, hold onto it tightly. The rest of the journey? This book will walk with you, step by step.</p>
+            <p class="chinese"><strong>真相是:</strong>你不需要100个理由,一个就够了。也许是为了自信地旅行,听懂喜欢的歌,找到更好的工作,或只是向自己证明"我可以"。无论你的理由是什么,请紧紧抓住。剩下的路,这本书会陪你一步步走。</p>
+        </div>
+
+        <div class="tip-box">
+            <p><strong>💡 Remember 记住:</strong> Every fluent speaker you admire was once a beginner who refused to give up. 你羡慕的每一个流利说英语的人,都曾经是从不放弃的初学者。</p>
+        </div>
+        <span class="page-number">Page 2</span>
+    </div>
+
+    <!-- Page 3: Method Overview -->
+    <div class="page content-page">
+        <h2>方法总览 Method Overview</h2>
+        <img class="page-image" src="methods_overview.png" alt="Methods Overview">
+        
+        <p class="english">This book teaches you five powerful methods that transform how you learn speaking. Each method targets a different skill, but together they create a complete system for rapid improvement.</p>
+        <p class="chinese">本书教你5个强大的方法,彻底改变你学习口语的方式。每个方法针对不同的技能,但组合在一起形成一个快速进步的完整系统。</p>
+
+        <div class="two-column">
+            <div class="method-card">
+                <h3>1. Active Recall<br>主动回忆法</h3>
+                <p class="english">Close your eyes and pull the word out from your memory. Strengthens memory muscles.</p>
+                <p class="chinese">闭上眼,把单词从记忆里"拽"出来。强化记忆肌肉。</p>
+            </div>
+
+            <div class="method-card">
+                <h3>2. Spaced Repetition<br>间隔复习法</h3>
+                <p class="english">Review words at increasing intervals: 2-3-5-7 days. Moves words to long-term memory.</p>
+                <p class="chinese">以递增间隔复习单词:2-3-5-7天。将单词转入长期记忆。</p>
+            </div>
+
+            <div class="method-card">
+                <h3>3. Shadowing<br>影子跟读法</h3>
+                <p class="english">Listen and repeat immediately, like a shadow. Trains pronunciation and rhythm.</p>
+                <p class="chinese">听完后立刻重复,像影子一样。训练发音和节奏。</p>
+            </div>
+
+            <div class="method-card">
+                <h3>4. Self-Talk<br>自说自话法</h3>
+                <p class="english">Talk to yourself in English during daily activities. Builds fluency and confidence.</p>
+                <p class="chinese">在日常活动中用英语自言自语。建立流利度和自信。</p>
+            </div>
+
+            <div class="method-card" style="grid-column: 1 / -1;">
+                <h3>5. Handwriting-Speaking Loop<br>手写-口说循环</h3>
+                <p class="english">Write while speaking aloud. Engages hand, mouth, ear, and eye for 4-channel learning.</p>
+                <p class="chinese">边写边大声说。调动手、口、耳、眼进行四通道学习。</p>
+            </div>
+        </div>
+
+        <div class="tip-box">
+            <p><strong>🎯 Pro Tip 专业提示:</strong> Use all five methods together for maximum impact. They are designed to complement each other perfectly. 一起使用这5个方法效果最佳。它们被设计为完美互补。</p>
+        </div>
+        <span class="page-number">Page 3</span>
+    </div>
+
+    <!-- Page 4: Active Recall -->
+    <div class="page content-page">
+        <h2>Method 1: Active Recall 主动回忆法</h2>
+        
+        <div class="bilingual-text">
+            <p class="english"><strong>Core Concept:</strong> Close your eyes and pull the word out from your memory. Don't just re-read; actively retrieve it. This process strengthens your memory muscles and creates stronger neural pathways.</p>
+            <p class="chinese"><strong>核心概念:</strong>闭上眼,把单词从记忆里主动"拽"出来。不要只是重读;要主动提取。这个过程强化你的记忆肌肉,创造更强的神经通路。</p>
+        </div>
+
+        <div class="highlight-box">
+            <h3>How to Practice 如何练习</h3>
+            <ol class="method-steps">
+                <li>
+                    <p class="english"><strong>Learn the word first</strong> - See it, hear it, say it once. 先学习单词——看、听、说一遍。</p>
+                </li>
+                <li>
+                    <p class="english"><strong>Wait 1-2 hours</strong> - Let your brain process it. 等待1-2小时——让大脑处理。</p>
+                </li>
+                <li>
+                    <p class="english"><strong>Close your eyes</strong> - Try to "see" the word in your mind. 闭眼——尝试在脑海中"看到"单词。</p>
+                </li>
+                <li>
+                    <p class="english"><strong>Say it out loud</strong> - Spell it and pronounce it. 大声说出来——拼写并发音。</p>
+                </li>
+                <li>
+                    <p class="english"><strong>Check yourself</strong> - Open your eyes and verify. 检查自己——睁开眼验证。</p>
+                </li>
+            </ol>
+        </div>
+
+        <div class="example-box">
+            <h3>Example 实例</h3>
+            <p class="english"><strong>Morning 早上:</strong> Learn the word "apple" - a-p-p-l-e</p>
+            <p class="chinese"><strong>早上:</strong>学习单词"apple" - a-p-p-l-e</p>
+            <br>
+            <p class="english"><strong>Lunchtime 午餐时:</strong> Close your eyes. Can you remember? a-p-p-l-e. Say it three times out loud.</p>
+            <p class="chinese"><strong>午餐时:</strong>闭眼。你能想起来吗?a-p-p-l-e。大声读三遍。</p>
+            <br>
+            <p class="english"><strong>Evening 晚上:</strong> Try again, but this time make a sentence: "I like apples."</p>
+            <p class="chinese"><strong>晚上:</strong>再试一次,但这次造个句子:"I like apples."</p>
+        </div>
+
+        <div class="tip-box">
+            <p><strong>🧠 Important 重要:</strong> If you struggle to remember, that's GOOD! It means your memory muscles are working and growing stronger. The struggle is where learning happens. 如果回忆困难,那很好!这意味着你的记忆肌肉正在工作并变强。挣扎就是学习发生的地方。</p>
+        </div>
+        <span class="page-number">Page 4</span>
+    </div>
+
+    <!-- Page 5: Spaced Repetition -->
+    <div class="page content-page">
+        <h2>Method 2: Spaced Repetition 间隔复习法</h2>
+        
+        <div class="bilingual-text">
+            <p class="english"><strong>Core Concept:</strong> Review words at increasing intervals to move them from short-term to long-term memory. The spacing effect is one of the most researched and proven learning techniques.</p>
+            <p class="chinese"><strong>核心概念:</strong>以递增间隔复习单词,将它们从短期记忆转移到长期记忆。间隔效应是经过最多研究和证明的学习技巧之一。</p>
+        </div>
+
+        <div class="highlight-box">
+            <h3>The 2-3-5-7 Formula 2-3-5-7公式</h3>
+            <p class="english">Learn today → Review in 2 days → Again in 3 days → Again in 5 days → Final review in 7 days</p>
+            <p class="chinese">今天学 → 2天后小复习 → 3天后再说一次 → 5天后 → 7天后最终复习</p>
+        </div>
+
+        <table>
+            <thead>
+                <tr>
+                    <th>Day 天数</th>
+                    <th>Task 任务</th>
+                    <th>Example 例句</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td><strong>Day 0 今天</strong></td>
+                    <td>Write + read 5 times 写+读5遍</td>
+                    <td>I like rice. 我喜欢米饭。</td>
+                </tr>
+                <tr>
+                    <td><strong>Day 2 第2天</strong></td>
+                    <td>Recall + speak 默写+朗读</td>
+                    <td>我米饭? → I like rice.</td>
+                </tr>
+                <tr>
+                    <td><strong>Day 5 第5天</strong></td>
+                    <td>Create 3 new sentences 造3句新句</td>
+                    <td>I like noodles. / I like tea. / I like sleep.</td>
+                </tr>
+                <tr>
+                    <td><strong>Day 7 第7天</strong></td>
+                    <td>Use in conversation 用于对话</td>
+                    <td>"What do you like?" "I like..."</td>
+                </tr>
+            </tbody>
+        </table>
+
+        <div class="example-box">
+            <h3>Real Example 真实案例</h3>
+            <p class="english"><strong>Word learned 学习的单词:</strong> "water"</p>
+            <br>
+            <p class="english"><strong>Day 0:</strong> Write "water" 5 times, say "w-a-t-e-r, water" each time</p>
+            <p class="english"><strong>Day 2:</strong> Close eyes, spell "water" from memory, say "I need water"</p>
+            <p class="english"><strong>Day 5:</strong> Make 3 sentences: "I drink water." / "Water is important." / "Do you want water?"</p>
+            <p class="english"><strong>Day 7:</strong> Use it naturally when thirsty: "Can I have some water?"</p>
+        </div>
+
+        <div class="tip-box">
+            <p><strong>📱 Digital Option 数字选择:</strong> Use apps like Anki or Quizlet that automatically schedule reviews using this formula. 使用Anki或Quizlet等应用程序,它们会自动按此公式安排复习。</p>
+        </div>
+        <span class="page-number">Page 5</span>
+    </div>
+
+    <!-- Page 6: Shadowing -->
+    <div class="page content-page">
+        <h2>Method 3: Shadowing 影子跟读法</h2>
+        <img class="page-image" src="shadowing_image.png" alt="Shadowing">
+        
+        <div class="bilingual-text">
+            <p class="english"><strong>Core Concept:</strong> Listen to native audio and repeat immediately, like a shadow. This trains your pronunciation, rhythm, intonation, and fluency all at once. It's how actors learn accents quickly.</p>
+            <p class="chinese"><strong>核心概念:</strong>听母语音频并立刻重复,像影子一样。这同时训练你的发音、节奏、语调和流利度。这是演员快速学习口音的方法。</p>
+        </div>
+
+        <div class="highlight-box">
+            <h3>3-Step Process 3步流程</h3>
+            <ol class="method-steps">
+                <li>
+                    <p class="english"><strong>Find 5-second audio</strong> - Slow, clear English (podcasts for learners, children's shows). 找5秒音频——慢速清晰的英语(学习者播客、儿童节目)。</p>
+                </li>
+                <li>
+                    <p class="english"><strong>Play, pause, repeat</strong> - Listen to one sentence, pause immediately, repeat out loud. 播放、暂停、重复——听一句话,立刻暂停,大声重复。</p>
+                </li>
+                <li>
+                    <p class="english"><strong>Record and compare</strong> - Record yourself, listen to both versions, adjust. 录音并对比——录下自己,听两个版本,调整。</p>
+                </li>
+            </ol>
+        </div>
+
+        <div class="formula">
+            🎯 Goal 目标: 80% voice overlap with the original
+        </div>
+
+        <div class="example-box">
+            <h3>Practice Dialogue 练习对话</h3>
+            <p class="english"><strong>Audio A:</strong> "How are you?" <span class="pronunciation">/haʊ ɑr ju/</span></p>
+            <p class="chinese">你好吗?</p>
+            <br>
+            <p class="english"><strong>Audio B:</strong> "Fine, thanks. And you?" <span class="pronunciation">/faɪn θæŋks ænd ju/</span></p>
+            <p class="chinese">很好,谢谢。你呢?</p>
+            <br>
+            <p class="english"><strong>Your turn 你的回合:</strong> Listen → Pause → Repeat → Record → Compare</p>
+        </div>
+
+        <div class="tip-box">
+            <p><strong>🔍 Focus Areas 关注重点:</strong></p>
+            <p class="english">• Rhythm 节奏 - Stress the right syllables 重读正确的音节</p>
+            <p class="english">• Intonation 语调 - Rise and fall of voice 声音的升降</p>
+            <p class="english">• Connected speech 连读 - Words flow together 单词连贯</p>
+            <p class="english">• Weak forms 弱读 - "and" becomes "n" "and"变成"n"</p>
+        </div>
+        <span class="page-number">Page 6</span>
+    </div>
+
+    <!-- Page 7: Self-Talk -->
+    <div class="page content-page">
+        <h2>Method 4: Self-Talk 自说自话法</h2>
+        
+        <div class="bilingual-text">
+            <p class="english"><strong>Core Concept:</strong> Talk to yourself in English during daily activities. This builds fluency, confidence, and thinking-in-English skills. It's the fastest way to get comfortable speaking.</p>
+            <p class="chinese"><strong>核心概念:</strong>在日常活动中用英语自言自语。这建立流利度、自信和英语思维技能。这是最快适应说英语的方法。</p>
+        </div>
+
+        <div class="highlight-box">
+            <h3>How to Practice 如何练习</h3>
+            <p class="english">Choose a daily activity (brushing teeth, cooking, walking) and describe what you're doing in English. Start with simple sentences, then add details.</p>
+            <p class="chinese">选择一个日常活动(刷牙、做饭、走路)并用英语描述你在做什么。从简单句开始,然后添加细节。</p>
+        </div>
+
+        <div class="example-box">
+            <h3>Example: Brushing Teeth 实例:刷牙</h3>
+            <p class="english"><strong>Level 1 初级:</strong> "I am brushing my teeth." 我在刷牙。</p>
+            <br>
+            <p class="english"><strong>Level 2 中级:</strong> "I am brushing my teeth. I use green toothpaste. It is mint flavor." 我在刷牙。我用绿色牙膏。是薄荷味的。</p>
+            <br>
+            <p class="english"><strong>Level 3 高级:</strong> "I am brushing my teeth carefully. I use green Colgate toothpaste. It tastes fresh and minty. I brush for two minutes. I need to brush twice a day." 我在仔细刷牙。我用绿色高露洁牙膏。尝起来清新薄荷味。我刷两分钟。我需要一天刷两次。</p>
+        </div>
+
+        <div class="two-column">
+            <div>
+                <h3>More Scenarios 更多场景</h3>
+                <p class="english"><strong>🍳 Cooking:</strong> "I am cutting vegetables. This is a carrot. It's orange."</p>
+                <p class="english"><strong>🚶 Walking:</strong> "I am walking to the store. It's sunny today. I see many people."</p>
+                <p class="english"><strong>🛒 Shopping:</strong> "I need to buy milk. Where is the milk? Oh, here it is. How much is it?"</p>
+                <p class="english"><strong>🚿 Showering:</strong> "The water is warm. I am washing my hair. This shampoo smells nice."</p>
+            </div>
+            <div>
+                <h3>7-Day Challenge 7天挑战</h3>
+                <table>
+                    <tr><th>Day 天</th><th>Task 任务</th></tr>
+                    <tr><td>1-2</td><td>2 minutes of self-talk 2分钟自言自语</td></tr>
+                    <tr><td>3-4</td><td>Add one detail sentence 加一个细节句</td></tr>
+                    <tr><td>5-6</td><td>Use 3 new words 用3个新词</td></tr>
+                    <tr><td>7</td><td>Record yourself for 2 minutes 录2分钟视频</td></tr>
+                </table>
+            </div>
+        </div>
+
+        <div class="tip-box">
+            <p><strong>🎤 Confidence Booster 信心提升:</strong> After 7 days of self-talk, your speaking anxiety will drop dramatically. You'll start thinking in English naturally. 7天自说自话后,你的说英语焦虑会大幅下降。你会开始自然地用英语思维。</p>
+        </div>
+        <span class="page-number">Page 7</span>
+    </div>
+
+    <!-- Page 8: Handwriting-Speaking Loop -->
+    <div class="page content-page">
+        <h2>Method 5: Handwriting-Speaking Loop 手写-口说循环</h2>
+        <img class="page-image" src="handwriting_loop_image.png" alt="Handwriting Loop">
+        
+        <div class="bilingual-text">
+            <p class="english"><strong>Core Concept:</strong> Write words while speaking them aloud. This activates four learning channels simultaneously: hand (writing), mouth (speaking), ear (hearing), and eye (seeing). The result? Much stronger memory formation.</p>
+            <p class="chinese"><strong>核心概念:</strong>边写单词边大声说出来。这同时激活四个学习通道:手(写)、口(说)、耳(听)、眼(看)。结果是?更强的记忆形成。</p>
+        </div>
+
+        <div class="highlight-box">
+            <h3>The Formula 公式</h3>
+            <p class="english"><strong>Write once + Say three times + Spell aloud while writing</strong></p>
+            <p class="chinese"><strong>写一遍 + 读三遍 + 写时大声拼读</strong></p>
+        </div>
+
+        <div class="example-box">
+            <h3>Step-by-Step Example 逐步实例</h3>
+            <p class="english"><strong>Word 单词:</strong> water</p>
+            <br>
+            <p class="english">✍️ <strong>Write 写:</strong> w-a-t-e-r (say each letter while writing 边写边说每个字母)</p>
+            <p class="english">🗣️ <strong>Say 说:</strong> "water" /ˈwɔːtər/ (say it once 说一遍)</p>
+            <p class="english">🗣️ <strong>Say 说:</strong> "water" (second time 第二遍)</p>
+            <p class="english">🗣️ <strong>Say 说:</strong> "water" (third time 第三遍)</p>
+            <p class="english">🧠 <strong>Memory trick 记忆技巧:</strong> water = 我特(wǒ tè) → 我特别爱喝水</p>
+        </div>
+
+        <div class="two-column">
+            <div>
+                <h3>More Examples 更多例子</h3>
+                <p class="english"><strong>book:</strong> b-o-o-k, book /bʊk/ → book = 不看(bù kàn) → 不看书</p>
+                <p class="english"><strong>house:</strong> h-o-u-s-e, house /haʊs/ → house = 好死(hǎo sǐ) → 好房子住到死</p>
+                <p class="english"><strong>friend:</strong> f-r-i-e-n-d, friend /frend/ → friend = 富来的(fù lái de) → 朋友让你富有</p>
+            </div>
+            <div>
+                <h3>Why It Works 为什么有效</h3>
+                <ul style="margin-left: 20px;">
+                    <li class="english">✋ Hand movement creates muscle memory 手部动作创造肌肉记忆</li>
+                    <li class="english">🗣️ Speaking reinforces pronunciation 说话强化发音</li>
+                    <li class="english">👂 Hearing yourself builds confidence 听自己建立信心</li>
+                    <li class="english">👁️ Seeing the word strengthens recognition 看单词强化识别</li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="tip-box">
+            <p><strong>⚡ Power Tip 强力提示:</strong> Use this method for just 10 words daily. In one month, you'll have 300 words deeply memorized! 每天只用这个方法记10个单词。一个月后,你将有300个单词被深度记忆!</p>
+        </div>
+        <span class="page-number">Page 8</span>
+    </div>
+
+
+    <!-- Page 9: Self-introduction Grammar -->
+    <div class="page content-page">
+        <h2>Grammar 1: Self-introduction 自我介绍</h2>
+        
+        <div class="bilingual-text">
+            <p class="english"><strong>Goal:</strong> Master the basic structure for introducing yourself. This is your foundation for meeting new people and starting conversations.</p>
+            <p class="chinese"><strong>目标:</strong>掌握自我介绍的基本结构。这是你结识新朋友和开始对话的基础。</p>
+        </div>
+
+        <div class="highlight-box">
+            <h3>Basic Template 基本模板</h3>
+            <div class="formula">
+                Hello, my name is [NAME].<br>
+                I am from [PLACE].<br>
+                I like [THING/ACTIVITY].
+            </div>
+            <div class="formula" style="background: #A3A99B;">
+                你好,我叫[名字]。<br>
+                我来自[地方]。<br>
+                我喜欢[事物/活动]。
+            </div>
+        </div>
+
+        <div class="example-box">
+            <h3>Example 实例</h3>
+            <p class="english"><strong>English:</strong> Hello, my name is Li Wei. I am from Beijing. I like reading books and playing basketball.</p>
+            <p class="chinese"><strong>中文:</strong>你好,我叫李伟。我来自北京。我喜欢读书和打篮球。</p>
+        </div>
+
+        <div class="two-column">
+            <div>
+                <h3>Substitution Practice 替换练习</h3>
+                <p class="english"><strong>Instead of "like", try 试着用:</strong></p>
+                <p class="english">love 热爱 → I love music.</p>
+                <p class="english">hate 讨厌 → I hate cold weather.</p>
+                <p class="english">need 需要 → I need more practice.</p>
+                <p class="english">want 想要 → I want to travel.</p>
+                <br>
+                <p class="english"><strong>Instead of "from", try 试着用:</strong></p>
+                <p class="english">live in 住在 → I live in Shanghai.</p>
+                <p class="english">study at 学习在 → I study at Beijing University.</p>
+                <p class="english">work at 工作在 → I work at a tech company.</p>
+            </div>
+            <div>
+                <h3>Extended Template 扩展模板</h3>
+                <div class="formula" style="font-size: 1rem; line-height: 1.8;">
+                    Hello, my name is [NAME].<br>
+                    I am from [PLACE].<br>
+                    I am [AGE] years old.<br>
+                    I work as a [JOB].<br>
+                    In my free time, I like [HOBBY].
+                </div>
+            </div>
+        </div>
+
+        <div class="tip-box">
+            <p><strong>🎯 Practice Task 练习任务:</strong> Write 5 different self-introductions using the template. Practice saying them out loud. Record yourself and listen. 用模板写5个不同的自我介绍。大声练习说出来。录下来听。</p>
+        </div>
+        <span class="page-number">Page 9</span>
+    </div>
+
+    <!-- Page 10: Past Tense -->
+    <div class="page content-page">
+        <h2>Grammar 2: Past Tense 过去式</h2>
+        
+        <div class="bilingual-text">
+            <p class="english"><strong>Goal:</strong> Talk about what happened yesterday, last week, or any time in the past. Essential for storytelling and daily conversation.</p>
+            <p class="chinese"><strong>目标:</strong>谈论昨天、上周或过去任何时间发生的事情。对讲故事和日常对话至关重要。</p>
+        </div>
+
+        <div class="highlight-box">
+            <h3>Structure 结构</h3>
+            <div class="formula">
+                Subject + Verb (past form) + Object/Time
+            </div>
+            <p class="english">Example: I visited Beijing last year. 我去年参观了北京。</p>
+        </div>
+
+        <div class="two-column">
+            <div>
+                <h3>Regular Verbs 规则动词</h3>
+                <p class="english">Add "-ed" to make past tense 加"-ed"构成过去式:</p>
+                <table>
+                    <tr><th>Base 原形</th><th>Past 过去式</th></tr>
+                    <tr><td>walk 走</td><td>walked</td></tr>
+                    <tr><td>talk 说话</td><td>talked</td></tr>
+                    <tr><td>play 玩</td><td>played</td></tr>
+                    <tr><td>watch 看</td><td>watched</td></tr>
+                    <tr><td>clean 打扫</td><td>cleaned</td></tr>
+                </table>
+            </div>
+            <div>
+                <h3>Irregular Verbs 不规则动词</h3>
+                <p class="english">Must memorize 必须记忆 - they change completely:</p>
+                <table>
+                    <tr><th>Base 原形</th><th>Past 过去式</th></tr>
+                    <tr><td>go 去</td><td>went</td></tr>
+                    <tr><td>eat 吃</td><td>ate</td></tr>
+                    <tr><td>see 看</td><td>saw</td></tr>
+                    <tr><td>write 写</td><td>wrote</td></tr>
+                    <tr><td>have 有</td><td>had</td></tr>
+                </table>
+            </div>
+        </div>
+
+        <div class="rhyme-box">
+            <h3>Memory Rhyme 记忆口诀</h3>
+            <p class="english">
+                look → looked 规律好,<br>
+                go → went 要记牢,<br>
+                eat → ate 嘴张大,<br>
+                write → wrote 手别抖。
+            </p>
+        </div>
+
+        <div class="example-box">
+            <h3>Practice Sentences 练习句子</h3>
+            <p class="english"><strong>Regular:</strong> I walked to the park yesterday. 我昨天走到公园。</p>
+            <p class="english"><strong>Irregular:</strong> I went to the cinema last night. 我昨晚去了电影院。</p>
+            <p class="english"><strong>Regular:</strong> She watched a movie on Sunday. 她周日看了电影。</p>
+            <p class="english"><strong>Irregular:</strong> He ate noodles for lunch. 他午饭吃了面条。</p>
+        </div>
+
+        <div class="tip-box">
+            <p><strong>📝 Practice Task 练习任务:</strong> Write 10 sentences about what you did yesterday. Use at least 5 irregular verbs. 写10个关于你昨天做了什么事的句子。至少用5个不规则动词。</p>
+        </div>
+        <span class="page-number">Page 10</span>
+    </div>
+
+    <!-- Page 11: Yes/No Questions -->
+    <div class="page content-page">
+        <h2>Grammar 3: Yes/No Questions 一般疑问句</h2>
+        
+        <div class="bilingual-text">
+            <p class="english"><strong>Goal:</strong> Learn how to ask questions that can be answered with "yes" or "no". Essential for making conversation and getting information.</p>
+            <p class="chinese"><strong>目标:</strong>学习如何问可以用"是"或"不是"回答的问题。对进行对话和获取信息至关重要。</p>
+        </div>
+
+        <div class="highlight-box">
+            <h3>Formula 公式</h3>
+            <div class="formula">
+                Auxiliary Verb + Subject + Base Verb + ?
+            </div>
+            <p class="english">Example: Do you like coffee? 你喜欢咖啡吗?</p>
+        </div>
+
+        <div class="two-column">
+            <div>
+                <h3>Transform Statements 陈述句变疑问句</h3>
+                <p class="english"><strong>Statement 陈述句:</strong> You like coffee. 你喜欢咖啡。</p>
+                <p class="english"><strong>Question 疑问句:</strong> Do you like coffee? 你喜欢咖啡吗?</p>
+                <br>
+                <p class="english"><strong>Statement:</strong> She works here. 她在这里工作。</p>
+                <p class="english"><strong>Question:</strong> Does she work here? 她在这里工作吗?</p>
+                <br>
+                <p class="english"><strong>Statement:</strong> They speak English. 他们说英语。</p>
+                <p class="english"><strong>Question:</strong> Do they speak English? 他们说英语吗?</p>
+            </div>
+            <div>
+                <h3>Short Answers 简短回答</h3>
+                <p class="english"><strong>Positive 肯定:</strong></p>
+                <p class="english">Yes, I do. / Yes, he does. / Yes, they do.</p>
+                <br>
+                <p class="english"><strong>Negative 否定:</strong></p>
+                <p class="english">No, I don't. / No, he doesn't. / No, they don't.</p>
+                <br>
+                <p class="english"><strong>Example:</strong></p>
+                <p class="english">Q: Do you like tea? 你喜欢茶吗?</p>
+                <p class="english">A: Yes, I do. / No, I don't. 是的,我喜欢。/ 不,我不喜欢。</p>
+            </div>
+        </div>
+
+        <div class="example-box">
+            <h3>More Examples 更多例子</h3>
+            <p class="english"><strong>Q:</strong> Do you speak English? 你说英语吗?</p>
+            <p class="english"><strong>A:</strong> Yes, I do. (a little) 是的,我说。(一点点)</p>
+            <br>
+            <p class="english"><strong>Q:</strong> Does she live in Shanghai? 她住在上海吗?</p>
+            <p class="english"><strong>A:</strong> No, she doesn't. She lives in Beijing. 不,她不在。她住在北京。</p>
+            <br>
+            <p class="english"><strong>Q:</strong> Do they work on Sunday? 他们周日工作吗?</p>
+            <p class="english"><strong>A:</strong> No, they don't. They rest. 不,他们不工作。他们休息。</p>
+        </div>
+
+        <div class="tip-box">
+            <p><strong>🔄 Practice Task 练习任务:</strong> Take 10 statements and transform them into yes/no questions. Practice asking and answering them. 拿10个陈述句变成一般疑问句。练习问和答。</p>
+        </div>
+        <span class="page-number">Page 11</span>
+    </div>
+
+    <!-- Page 12: Negative Sentences -->
+    <div class="page content-page">
+        <h2>Grammar 4: Negative Sentences 否定句</h2>
+        
+        <div class="bilingual-text">
+            <p class="english"><strong>Goal:</strong> Learn how to say what you don't like, don't want, or don't do. Essential for expressing preferences and setting boundaries.</p>
+            <p class="chinese"><strong>目标:</strong>学习如何说你不喜欢、不想要或不做什么。对表达偏好和设定界限至关重要。</p>
+        </div>
+
+        <div class="highlight-box">
+            <h3>Formula 公式</h3>
+            <div class="formula">
+                Subject + Auxiliary Verb + not + Base Verb
+            </div>
+            <p class="english">Example: I do not (don't) like cold weather. 我不喜欢冷天气。</p>
+        </div>
+
+        <div class="two-column">
+            <div>
+                <h3>Contractions 缩略形式</h3>
+                <table>
+                    <tr><th>Full 完整</th><th>Contraction 缩略</th></tr>
+                    <tr><td>I do not</td><td>I don't</td></tr>
+                    <tr><td>He does not</td><td>He doesn't</td></tr>
+                    <tr><td>She does not</td><td>She doesn't</td></tr>
+                    <tr><td>It does not</td><td>It doesn't</td></tr>
+                    <tr><td>They do not</td><td>They don't</td></tr>
+                    <tr><td>We do not</td><td>We don't</td></tr>
+                </table>
+            </div>
+            <div>
+                <h3>Examples 例子</h3>
+                <p class="english">I don't like spicy food. 我不喜欢辣的食物。</p>
+                <p class="english">She doesn't eat meat. 她不吃肉。</p>
+                <p class="english">They don't work on weekends. 他们周末不工作。</p>
+                <p class="english">He doesn't speak Chinese. 他不说中文。</p>
+                <p class="english">We don't watch TV much. 我们不常看电视。</p>
+                <p class="english">It doesn't rain here often. 这里不常下雨。</p>
+            </div>
+        </div>
+
+        <div class="example-box">
+            <h3>Practice: Write 10 "I don't..." Sentences 练习:写10个"我不..."句子</h3>
+            <ol>
+                <li class="english">I don't like ________________.</li>
+                <li class="english">I don't eat ________________.</li>
+                <li class="english">I don't watch ________________.</li>
+                <li class="english">I don't play ________________.</li>
+                <li class="english">I don't need ________________.</li>
+                <li class="english">I don't want ________________.</li>
+                <li class="english">I don't understand ________________.</li>
+                <li class="english">I don't remember ________________.</li>
+                <li class="english">I don't have ________________.</li>
+                <li class="english">I don't go to ________________.</li>
+            </ol>
+        </div>
+
+        <div class="tip-box">
+            <p><strong>✍️ Practice Method 练习方法:</strong> Write each sentence while saying it out loud. This combines handwriting-speaking loop with negative sentence practice! 边写边大声说。这结合了手写-口说循环和否定句练习!</p>
+        </div>
+        <span class="page-number">Page 12</span>
+    </div>
+
+    <!-- Page 13: High-Frequency Phrases -->
+    <div class="page content-page">
+        <h2>High-Frequency Speaking Phrases 高频口语20句</h2>
+        
+        <div class="bilingual-text">
+            <p class="english"><strong>Goal:</strong> Master these 20 essential phrases for daily conversation. They appear in almost every English conversation and will make you sound more natural immediately.</p>
+            <p class="chinese"><strong>目标:</strong>掌握这20个日常对话必备短语。它们出现在几乎每一个英语对话中,会立刻让你听起来更自然。</p>
+        </div>
+
+        <div class="two-column">
+            <div class="phrase-item">
+                <p class="phrase-english">1. I'm good, thanks.</p>
+                <p class="phrase-chinese">我很好,谢谢。</p>
+            </div>
+            <div class="phrase-item">
+                <p class="phrase-english">2. Long time no see!</p>
+                <p class="phrase-chinese">好久不见!</p>
+            </div>
+            <div class="phrase-item">
+                <p class="phrase-english">3. Same here.</p>
+                <p class="phrase-chinese">我也是。</p>
+            </div>
+            <div class="phrase-item">
+                <p class="phrase-english">4. Sounds good.</p>
+                <p class="phrase-chinese">听起来不错。</p>
+            </div>
+            <div class="phrase-item">
+                <p class="phrase-english">5. I'll be right back.</p>
+                <p class="phrase-chinese">我马上回来。</p>
+            </div>
+            <div class="phrase-item">
+                <p class="phrase-english">6. No worries.</p>
+                <p class="phrase-chinese">别担心。/ 没事。</p>
+            </div>
+            <div class="phrase-item">
+                <p class="phrase-english">7. Could you speak slowly?</p>
+                <p class="phrase-chinese">您能说慢点吗?</p>
+            </div>
+            <div class="phrase-item">
+                <p class="phrase-english">8. What do you mean?</p>
+                <p class="phrase-chinese">您什么意思?</p>
+            </div>
+            <div class="phrase-item">
+                <p class="phrase-english">9. I didn't catch that.</p>
+                <p class="phrase-chinese">我没听清。</p>
+            </div>
+            <div class="phrase-item">
+                <p class="phrase-english">10. See you tomorrow.</p>
+                <p class="phrase-chinese">明天见。</p>
+            </div>
+            <div class="phrase-item">
+                <p class="phrase-english">11. How's it going?</p>
+                <p class="phrase-chinese">怎么样啊?</p>
+            </div>
+            <div class="phrase-item">
+                <p class="phrase-english">12. Not bad.</p>
+                <p class="phrase-chinese">还不错。</p>
+            </div>
+            <div class="phrase-item">
+                <p class="phrase-english">13. That's awesome!</p>
+                <p class="phrase-chinese">太棒了!</p>
+            </div>
+            <div class="phrase-item">
+                <p class="phrase-english">14. I have no idea.</p>
+                <p class="phrase-chinese">我不知道。</p>
+            </div>
+            <div class="phrase-item">
+                <p class="phrase-english">15. Let me think.</p>
+                <p class="phrase-chinese">让我想想。</p>
+            </div>
+            <div class="phrase-item">
+                <p class="phrase-english">16. Take care.</p>
+                <p class="phrase-chinese">保重。</p>
+            </div>
+            <div class="phrase-item">
+                <p class="phrase-english">17. Good luck!</p>
+                <p class="phrase-chinese">祝你好运!</p>
+            </div>
+            <div class="phrase-item">
+                <p class="phrase-english">18. You're welcome.</p>
+                <p class="phrase-chinese">不客气。</p>
+            </div>
+            <div class="phrase-item">
+                <p class="phrase-english">19. Excuse me.</p>
+                <p class="phrase-chinese">打扰一下。</p>
+            </div>
+            <div class="phrase-item">
+                <p class="phrase-english">20. Have a good day!</p>
+                <p class="phrase-chinese">祝你有美好的一天!</p>
+            </div>
+        </div>
+
+        <div class="tip-box">
+            <p><strong>🎯 Practice Method 练习方法:</strong> Use the Handwriting-Speaking Loop. Write each phrase while saying it aloud 3 times. Practice using 5 phrases daily in self-talk. 使用手写-口说循环。边写每个短语边大声说3遍。每天在自言自语中练习使用5个短语。</p>
+        </div>
+        <span class="page-number">Page 13</span>
+    </div>
+
+    <!-- Page 14: 30-Day Challenge -->
+    <div class="page content-page">
+        <h2>30-Day Challenge 30天挑战</h2>
+        
+        <div class="bilingual-text">
+            <p class="english"><strong>Goal:</strong> Transform your speaking in 30 days with progressive daily tasks. Each week builds on the previous one.</p>
+            <p class="chinese"><strong>目标:</strong>通过渐进式每日任务在30天内改变你的口语。每一周都在前一周的基础上提升。</p>
+        </div>
+
+        <div class="highlight-box">
+            <h3>How to Use 如何使用</h3>
+            <p class="english">Follow the calendar below. Complete each day's task and check the box. If you miss a day, don't worry - just continue the next day. Consistency matters more than perfection.</p>
+            <p class="chinese">跟随下面的日历。完成每天的任务并打勾。如果错过一天,别担心——第二天继续。一致性比完美更重要。</p>
+        </div>
+
+        <h3>Week 1: Foundation 第1周:基础</h3>
+        <div class="calendar-grid">
+            <div class="calendar-day"><div class="day-number">Day 1</div><div class="task">Handwrite + speak 10 words 手写+说10个词</div></div>
+            <div class="calendar-day"><div class="day-number">Day 2</div><div class="task">Self-talk 2 minutes 自说自话2分钟</div></div>
+            <div class="calendar-day"><div class="day-number">Day 3</div><div class="task">Shadow 5 sentences 跟读5句</div></div>
+            <div class="calendar-day"><div class="day-number">Day 4</div><div class="task">Active recall 10 words 主动回忆10词</div></div>
+            <div class="calendar-day"><div class="day-number">Day 5</div><div class="task">Introduce yourself 自我介绍</div></div>
+            <div class="calendar-day"><div class="day-number">Day 6</div><div class="task">Use 5 phrases 用5个短语</div></div>
+            <div class="calendar-day"><div class="day-number">Day 7</div><div class="task">Review + record 复习+录音</div></div>
+        </div>
+
+        <h3>Week 2: Building 第2周:建立</h3>
+        <div class="calendar-grid">
+            <div class="calendar-day"><div class="day-number">Day 8</div><div class="task">Past tense practice 过去式练习</div></div>
+            <div class="calendar-day"><div class="day-number">Day 9</div><div class="task">Ask 5 questions 问5个问题</div></div>
+            <div class="calendar-day"><div class="day-number">Day 10</div><div class="task">Self-talk 5 minutes 自说自话5分钟</div></div>
+            <div class="calendar-day"><div class="day-number">Day 11</div><div class="task">Shadow 10 sentences 跟读10句</div></div>
+            <div class="calendar-day"><div class="day-number">Day 12</div><div class="task">Make 10 negatives 造10个否定句</div></div>
+            <div class="calendar-day"><div class="day-number">Day 13</div><div class="task">Use 10 phrases 用10个短语</div></div>
+            <div class="calendar-day"><div class="day-number">Day 14</div><div class="task">Record 2-minute self-talk 录2分钟自说自话</div></div>
+        </div>
+
+        <h3>Week 3: Expanding 第3周:扩展</h3>
+        <div class="calendar-grid">
+            <div class="calendar-day"><div class="day-number">Day 15</div><div class="task">Tell yesterday's story 讲昨天的事</div></div>
+            <div class="calendar-day"><div class="day-number">Day 16</div><div class="task">Shadow 2-minute audio 跟读2分钟音频</div></div>
+            <div class="calendar-day"><div class="day-number">Day 17</div><div class="task">Conversation practice 对话练习</div></div>
+            <div class="calendar-day"><div class="day-number">Day 18</div><div class="task">Use 15 phrases 用15个短语</div></div>
+            <div class="calendar-day"><div class="day-number">Day 19</div><div class="task">Ask and answer 10 Q&A 问答复10句</div></div>
+            <div class="calendar-day"><div class="day-number">Day 20</div><div class="task">Self-talk 10 minutes 自说自话10分钟</div></div>
+            <div class="calendar-day"><div class="day-number">Day 21</div><div class="task">Review week + record 复习一周+录音</div></div>
+        </div>
+
+        <h3>Week 4: Mastery 第4周:掌握</h3>
+        <div class="calendar-grid">
+            <div class="calendar-day"><div class="day-number">Day 22</div><div class="task">80% shadow accuracy 跟读准确率达80%</div></div>
+            <div class="calendar-day"><div class="day-number">Day 23</div><div class="task">5-minute free talk 自由说5分钟</div></div>
+            <div class="calendar-day"><div class="day-number">Day 24</div><div class="task">All 20 phrases 使用全部20个短语</div></div>
+            <div class="calendar-day"><div class="day-number">Day 25</div><div class="task">Describe your day 描述你的一天</div></div>
+            <div class="calendar-day"><div class="day-number">Day 26</div><div class="task">Past + present + future 过去+现在+将来</div></div>
+            <div class="calendar-day"><div class="day-number">Day 27</div><div class="task">Conversation role-play 对话角色扮演</div></div>
+            <div class="calendar-day"><div class="day-number">Day 28</div><div class="task">Teach someone 教别人</div></div>
+        </div>
+
+        <h3>Final Days 最后几天</h3>
+        <div class="calendar-grid">
+            <div class="calendar-day"><div class="day-number">Day 29</div><div class="task">Perfect self-introduction 完善自我介绍</div></div>
+            <div class="calendar-day"><div class="day-number">Day 30</div><div class="task">Record 5-minute video 录5分钟视频</div></div>
+        </div>
+
+        <div class="tip-box">
+            <p><strong>🎉 Success Tip 成功提示:</strong> Post your Day 30 video to social media or share with friends. Celebrate your progress! The key is consistency, not perfection. 把第30天的视频发布到社交媒体或分享给朋友。庆祝你的进步!关键是坚持,不是完美。</p>
+        </div>
+        <span class="page-number">Page 14</span>
+    </div>
+
+    <!-- Page 15: Self-Check List -->
+    <div class="page content-page">
+        <h2>Self-Check List 自我检测表</h2>
+        
+        <div class="bilingual-text">
+            <p class="english"><strong>Goal:</strong> Track your progress and celebrate achievements. Check each box when you can confidently do the task.</p>
+            <p class="chinese"><strong>目标:</strong>追踪你的进步并庆祝成就。当你能自信完成任务时勾选每个框。</p>
+        </div>
+
+        <div class="highlight-box">
+            <h3>Level 1: Foundation 基础级</h3>
+            <ul class="checklist">
+                <li>
+                    <p class="english">I can introduce myself in English. 我能用英语自我介绍。</p>
+                    <p class="chinese">"Hello, my name is ___. I am from ___. I like ___."</p>
+                </li>
+                <li>
+                    <p class="english">I can ask simple questions. 我能问简单问题。</p>
+                    <p class="chinese">"Do you like ___?" "Where are you from?" "What is this?"</p>
+                </li>
+                <li>
+                    <p class="english">I can answer yes/no questions. 我能回答一般疑问句。</p>
+                    <p class="chinese">"Yes, I do." "No, I don't." "Yes, I can." "No, I can't."</p>
+                </li>
+                <li>
+                    <p class="english">I can use 20 new words correctly. 我能正确使用20个新单词。</p>
+                    <p class="chinese">Write them here: _________________</p>
+                </li>
+                <li>
+                    <p class="english">I can speak for 30 seconds without stopping. 我能说30秒不停顿。</p>
+                    <p class="chinese">Topic: Introduce yourself 主题:自我介绍</p>
+                </li>
+            </ul>
+        </div>
+
+        <div class="highlight-box" style="border-left-color: #D8A05F;">
+            <h3>Level 2: Intermediate 中级</h3>
+            <ul class="checklist">
+                <li>
+                    <p class="english">I can talk about what I did yesterday. 我能谈论昨天做了什么。</p>
+                    <p class="chinese">"Yesterday, I ___. Then I ___."</p>
+                </li>
+                <li>
+                    <p class="english">I can use past tense verbs correctly. 我能正确使用过去式动词。</p>
+                    <p class="chinese">Regular: walked, talked, played / Irregular: went, ate, saw</p>
+                </li>
+                <li>
+                    <p class="english">I can make negative sentences. 我能造否定句。</p>
+                    <p class="chinese">"I don't like ___." "She doesn't ___."</p>
+                </li>
+                <li>
+                    <p class="english">I can use all 20 high-frequency phrases. 我能使用全部20个高频短语。</p>
+                    <p class="chinese">"Sounds good!" "Long time no see!" "No worries."</p>
+                </li>
+                <li>
+                    <p class="english">I can speak for 2 minutes continuously. 我能连续说2分钟。</p>
+                    <p class="chinese">Topic: My daily routine 主题:我的日常生活</p>
+                </li>
+            </ul>
+        </div>
+
+        <div class="highlight-box" style="border-left-color: #A3A99B;">
+            <h3>Level 3: Advanced 高级</h3>
+            <ul class="checklist">
+                <li>
+                    <p class="english">I can shadow native audio with 80% accuracy. 我能跟读母语音频达到80%准确度。</p>
+                    <p class="chinese">Voice matches rhythm and pronunciation closely</p>
+                </li>
+                <li>
+                    <p class="english">I can self-talk for 10 minutes in English. 我能用英语自说自话10分钟。</p>
+                    <p class="chinese">Describing daily activities without stopping</p>
+                </li>
+                <li>
+                    <p class="english">I can use 100+ new words confidently. 我能自信使用100+新单词。</p>
+                    <p class="chinese">Keep a vocabulary journal to track</p>
+                </li>
+                <li>
+                    <p class="english">I can have a basic conversation with a native speaker. 我能和母语者进行基本对话。</p>
+                    <p class="chinese">Introducing self, asking questions, responding naturally</p>
+                </li>
+                <li>
+                    <p class="english">I can express my opinions simply. 我能简单表达我的观点。</p>
+                    <p class="chinese">"I think ___." "In my opinion ___." "I believe ___."</p>
+                </li>
+            </ul>
+        </div>
+
+        <div class="tip-box">
+            <p><strong>🎯 Next Steps 下一步:</strong> After checking most boxes, you're ready for intermediate materials, conversation partners, and real-world practice. Keep going! 勾选完大部分框后,你准备好学习中级材料、找对话伙伴和真实世界练习了。继续前进!</p>
+        </div>
+        <span class="page-number">Page 15</span>
+    </div>
+
+    <!-- Page 16: Final Page -->
+    <div class="page final-page">
+        <img src="final_inspiration.png" alt="Final Inspiration">
+        <h2>Speak Out Loud—Right Now</h2>
+        <p class="chinese-final">开口那一刻,英语就是你的。</p>
+        <p class="call-to-action">
+            You now have all the tools you need. The methods, the grammar, the phrases, the plan. <br><br>
+            你现在拥有了所需的所有工具。方法、语法、短语、计划。<br><br>
+            <strong>The only thing left is to open your mouth and speak.</strong><br>
+            <strong>唯一剩下的就是张开嘴说出来。</strong><br><br>
+            Start today. Start now. Say something. Anything. <br>
+            从今天开始。从现在开始。说点什么。什么都行。<br><br>
+            "Hello. My name is ___. I am learning English."<br><br>
+            That's all it takes to begin. <br>
+            这就是开始所需的一切。
+        </p>
+        <div style="margin-top: 40px; font-size: 1.2rem; opacity: 0.85;">
+            <em>Your English speaking journey starts with a single word.<br>
+            你的英语口语之旅从一个单词开始。</em>
+        </div>
+        <div style="margin-top: 50px; padding: 20px 40px; border: 2px solid rgba(253, 251, 246, 0.5); border-radius: 50px; display: inline-block;">
+            <strong>Go. Speak. Now. 去。说。现在。</strong>
+        </div>
+
+        <!-- Footer Section -->
+        <div class="footer-section" style="margin-top: 60px; width: 100%; padding-top: 30px; border-top: 1px solid rgba(253, 251, 246, 0.3);">
+            <h3 style="color: #FDFBF6; font-family: 'Sorts Mill Goudy', serif; font-size: 2.5rem; margin-bottom: 30px; border-bottom: none;">Thank You</h3>
+            
+            <div style="display: flex; justify-content: center; gap: 40px; margin-bottom: 30px;">
+                <img src="jead.JPG" alt="Portrait" style="width: 140px; height: 140px; object-fit: cover; border-radius: 15px; border: 4px solid rgba(253, 251, 246, 0.9); box-shadow: 0 8px 20px rgba(0,0,0,0.25);">
+                <img src="sharid09.jpg" alt="Portrait" style="width: 140px; height: 140px; object-fit: cover; border-radius: 15px; border: 4px solid rgba(253, 251, 246, 0.9); box-shadow: 0 8px 20px rgba(0,0,0,0.25);">
+            </div>
+
+            <div class="call-to-action-footer" style="font-size: 1.25rem; line-height: 1.6;">
+                <p style="margin-bottom: 10px; font-weight: 600;">Ready to improve your English? Book your free consultation for personalized coaching, business English, and marketing communication skills.</p>
+                <p style="font-family: 'Noto Sans SC', sans-serif; opacity: 0.95;">提升英语水平，从免费咨询开始！专业一对一辅导，商务英语与营销沟通技巧全面提升</p>
+            </div>
+        </div>
+    </div>
+
+</body>
+</html>
+

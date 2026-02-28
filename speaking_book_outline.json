@@ -1,0 +1,100 @@
+{
+  "pages": [
+    {
+      "number": 1,
+      "type": "cover",
+      "title": "English-Chinese Speaking Starter 双语口语小书",
+      "content": "15个方法·纯口语·零压力 | 15 Methods, Pure Speaking, Zero Pressure"
+    },
+    {
+      "number": 2,
+      "type": "content",
+      "title": "Why 说英语? 为什么学英语?",
+      "content": "This page presents a 150-word motivational section in both English and Chinese, explaining why learning English speaking is valuable. It includes relatable reasons like connecting with the world, career growth, and personal fulfillment. The tone is encouraging and friendly, designed to inspire beginners who have some basic English background from school but lack speaking confidence."
+    },
+    {
+      "number": 3,
+      "type": "content",
+      "title": "方法总览 Method Overview",
+      "content": "This page introduces the five core speaking methods that will be covered in detail: Active Recall (主动回忆法), Spaced Repetition (间隔复习法), Shadowing (影子跟读法), Self-Talk (自说自话法), and Handwriting-Speaking Loop (手写-口说循环). Each method is presented with a brief English-Chinese description and a visual icon or symbol to make them memorable."
+    },
+    {
+      "number": 4,
+      "type": "content",
+      "title": "Method 1: Active Recall 主动回忆法",
+      "content": "This page explains the Active Recall technique with step-by-step instructions in both languages. It includes practical examples showing how to close eyes and actively pull words from memory. The page features example scenarios like learning 'apple' in the morning and recalling it during lunch, with tips about why struggling to remember actually strengthens memory muscles."
+    },
+    {
+      "number": 5,
+      "type": "content",
+      "title": "Method 2: Spaced Repetition 间隔复习法",
+      "content": "This page teaches the Spaced Repetition system with the 2-3-5-7 formula. It includes a visual table showing the Day 0, Day 2, Day 3, Day 5, and Day 7 review schedule with example sentences like 'I like rice.' The page demonstrates how to progress from writing and reading to creating new sentences, with Chinese explanations of each step."
+    },
+    {
+      "number": 6,
+      "type": "content",
+      "title": "Method 3: Shadowing 影子跟读法",
+      "content": "This page breaks down the Shadowing technique into three clear steps: finding 5-second slow audio, playing and immediately repeating, then recording and comparing. It includes example dialogue snippets like 'How are you?' with pronunciation tips, and explains the goal of 80% voice overlap between the learner and the original audio."
+    },
+    {
+      "number": 7,
+      "type": "content",
+      "title": "Method 4: Self-Talk 自说自话法",
+      "content": "This page introduces the Self-Talk method with practical daily scenarios like brushing teeth. It provides example monologues in both English and Chinese: 'I am brushing my teeth. I use green toothpaste. It is mint.' The page emphasizes the 2-minute daily practice for 7 days to achieve speaking breakthrough from zero to one, with tips on incorporating this into daily routines."
+    },
+    {
+      "number": 8,
+      "type": "content",
+      "title": "Method 5: Handwriting-Speaking Loop 手写口说循环",
+      "content": "This page explains the Handwriting-Speaking Loop technique where writing and speaking reinforce each other. It demonstrates the method with examples like writing 'water' while spelling out 'w-a-t-e-r' and pronouncing it /ˈwɔːtər/. The page includes Chinese mnemonic connections like 'water = 我特(wǒ tè) → 我特别爱喝水' to show how four-channel learning (hand, mouth, ear, eye) creates stronger memory."
+    },
+    {
+      "number": 9,
+      "type": "content",
+      "title": "Grammar 1: Self-introduction 自我介绍模板",
+      "content": "This page presents sentence pattern templates for self-introduction with English structure and Chinese translation. It shows the basic pattern 'Hello, my name is ___. I am from ___. I like ___.' with Chinese对照. The page includes substitution exercises encouraging learners to replace 'like' with hate/love/need, and 'from' with live in/study at, providing multiple examples for practice."
+    },
+    {
+      "number": 10,
+      "type": "content",
+      "title": "Grammar 2: Past Tense 过去式",
+      "content": "This page teaches past tense formation with the structure Subject + V2 (past verb). It includes regular examples like 'I visited Beijing' with Chinese translation, and a memorable rhyme for irregular verbs: 'look→looked 规律好, go→went 要记牢, eat→ate 嘴张大, write→wrote 手别抖.' The page clearly distinguishes between regular -ed endings and irregular verbs that must be memorized."
+    },
+    {
+      "number": 11,
+      "type": "content",
+      "title": "Grammar 3: Yes/No Questions 一般疑问句",
+      "content": "This page explains the formula for forming yes/no questions: Auxiliary Verb + Subject + Base Verb. It provides clear examples like 'Do you like coffee?' with Chinese translation '你喜欢咖啡吗?' The page includes short answer patterns 'Yes, I do. / No, I don't.' and transformation practice showing how to convert statements 'She works.' into questions 'Does she work?'"
+    },
+    {
+      "number": 12,
+      "type": "content",
+      "title": "Grammar 4: Negative Sentences 否定句",
+      "content": "This page teaches negative sentence construction with the formula Subject + Auxiliary Verb + not + Base Verb. It demonstrates with examples like 'I do not (don't) like cold weather.' with Chinese translation '我不喜欢冷天气.' The page provides a practical tip to write and speak 10 'I don't ___' sentences while writing, emphasizing the importance of combining physical writing with speaking practice."
+    },
+    {
+      "number": 13,
+      "type": "content",
+      "title": "High-Frequency Speaking Phrases 高频口语20句",
+      "content": "This page presents 20 essential speaking phrases for daily conversation with English and Chinese对照. It includes practical expressions like 'I'm good, thanks. 我很好,谢谢。', 'Long time no see! 好久不见！', 'Same here. 我也是。', 'Sounds good. 听起来不错。', and useful clarification phrases like 'Could you speak slowly? 您能说慢点吗?' and 'I didn't catch that. 我没听清。'"
+    },
+    {
+      "number": 14,
+      "type": "content",
+      "title": "30-Day Challenge 30天挑战日历",
+      "content": "This page features a 30-day challenge calendar table with daily tasks progressing from basic to advanced. It includes Week 1 tasks like 'Handwrite + read 10 self-introduction sentences', Week 2 'Record 1-minute self-talk', Week 3 'Use past tense to talk about yesterday', and Week 4 'Shadow 2-minute audio with 80% overlap' culminating in 'Video self-introduction and share with community' on Day 30."
+    },
+    {
+      "number": 15,
+      "type": "content",
+      "title": "Self-Check List 自我检测表",
+      "content": "This page provides a self-assessment checklist for learners to track their progress. It includes five key milestones with checkboxes: 'I can introduce myself in English. 我能用英语自我介绍。', 'I can ask simple questions. 我能问简单问题。', 'I can talk about yesterday. 我能谈论昨天的事。', 'I can use 50 new words. 我能使用50个新单词。', and 'I can speak without looking at notes for 30 seconds. 我能脱稿说30秒。'"
+    },
+    {
+      "number": 16,
+      "type": "final",
+      "title": "Speak Out Loud—Right Now 开口那一刻,英语就是你的",
+      "content": "This final page delivers an inspiring closing message in both languages, encouraging learners to take action and speak immediately. It emphasizes that the moment they open their mouth to speak, the language becomes truly theirs, reinforcing the book's core message of confidence and active practice."
+    }
+  ]
+}
